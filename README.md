@@ -9,4 +9,4 @@
 ; we are a traumagen system, suspected OSDD, many of us cosplay as ourselves. please treat us as actual people, if you wanna ask us about our sources be polite abt it and be okay with us saying no <3 <br>
 
 
-If you wish to know more, our prns.cc page is in our links. if you want our discord, please ask thought the likelyhood changes depending on if we've talked to you before/multiple times or not.
+If you wish to know more, our prns.cc page is in our links. if you want our discord, please ask though the likelyhood changes depending on if we've talked to you before/multiple times or not.
